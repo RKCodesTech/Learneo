@@ -10,4 +10,4 @@ public class LearneoApplication {
 		SpringApplication.run(LearneoApplication.class, args);
 	}
 
-}
+}   
